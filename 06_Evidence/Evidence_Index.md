@@ -1,9 +1,7 @@
-# Evidence index
+# Evidence Index — Code0 QA Assessment
 
-| ID | Evidence | Observation | Associated cases | Limitations |
-| --- | --- | --- | --- | --- |
-| EV-001 | [Code0 error screenshot](Screenshots/EVIDENCE_001_Code0_Error.png) | Code0 window, Codex provisioning error and earlier session fetch alert | TC-008, SET-001 | Screenshot does not show the full prompt or prove the cause of the failure. |
-| OBS-001 | [Session troubleshooting](Session_Troubleshooting.md) | Sign-in display, 193 indexed, provider selection and errors | SET-002, SET-003, TC-008 | Recorded from live UI and CLI; no separate screenshot for sign-in or indexing. |
-| SRC-001 | `C:\SpecDiff\server\src\engine\constants.js:2` | Independent ground truth: engine version 1.5.0 at tested local commit | TC-008, TC-021 | Source inspection is not a Code0 answer. |
-
-Only EV-001 is a screenshot. No recording or successful Code0 AI answer was captured.
+| Evidence ID | Filename | Description | Associated Test Case(s) | Associated Observation / Blocker | What It Demonstrates | Limitations |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **EV-001** | [EVIDENCE_001_Code0_Error.png](Screenshots/EVIDENCE_001_Code0_Error.png) | Screenshot of VS Code (`1.150.0`) with CodeZero (`2.3.2`) open on `C:\SpecDiff` | `SET-001`, `SET-002`, `SET-003`, `TC-008` | `OBS-001`, `BLK-001` | Extension activated in VS Code, `specdiff` workspace detected in Files pane, Codex provider error (`Windows sandbox: app runtime provisioning service is unavailable`), and persistent `Could not check your session — fetch failed` toast. | Does not show the `193 indexed` count (observed separately in accessibility state) or the Claude `/login` error. |
+| **EV-002** | [Session_Troubleshooting.md](Session_Troubleshooting.md) | Detailed troubleshooting log of session, network, Codex, and Claude provider checks | `SET-001`–`SET-003`, `TC-008` | `OBS-001`, `BLK-001`, `BLK-002` | Documents DNS/HTTPS checks (`auth.frigga.cloud`, `github.com`), team graph indexing (`193` files), Codex sandbox failure, and Claude `2.1.345` `loggedIn: false` status. | Text log rather than video recording; no successful AI chat response was obtainable. |
+| **EV-003** | [Manual_Capture_Batch.md](Manual_Capture_Batch.md) | Manual capture checklist and instructions for future unblocked testing | `TC-001`–`TC-029` | `BLK-001`, `BLK-002` | Provides reproducible steps to capture screenshots once a working AI provider is authenticated. | Planned capture guide; 28 prompt cases remain unexecuted. |
