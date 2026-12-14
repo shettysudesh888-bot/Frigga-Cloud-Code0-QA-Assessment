@@ -167,6 +167,17 @@ Retesting on 14 December 2026 confirmed that `SET-001`–`SET-003` remain passin
 | **Req 5: Retesting & Regression** | Partial | Environment & `TC-008` retested; no fix to verify |
 | **Req 6: AI Product Exploration (3–5 examples)** | Partial | Setup & error examples documented; AI answers blocked |
 
+## Official Evaluation Criteria & Compliance
+
+| Evaluation Criterion | Weight | Deliverables & Evidence | Completion Status |
+| :--- | :---: | :--- | :--- |
+| **Code0 workflow coverage** | 15% | [02_Test_Cases_and_Coverage_Matrix.xlsx](02_Test_Cases_and_Coverage_Matrix.xlsx) (`Coverage Matrix`) | Partial (Setup Complete; AI Blocked) |
+| **Bug identification and significance** | 25% | [03_Defect_Reports_and_Regression.xlsx](03_Defect_Reports_and_Regression.xlsx) (`OBS-001`, `BLK-001`, `BLK-002`) | Partial (0 Confirmed Defects) |
+| **Test case quality and coverage** | 20% | [02_Test_Cases_and_Coverage_Matrix.xlsx](02_Test_Cases_and_Coverage_Matrix.xlsx) (32 audited cases) | Completed (Design) / Partial (Execution) |
+| **Reproduction steps and evidence** | 15% | [06_Evidence/Evidence_Index.md](06_Evidence/Evidence_Index.md), [EVIDENCE_001_Code0_Error.png](06_Evidence/Screenshots/EVIDENCE_001_Code0_Error.png) | Partial (Blocker Evidence Captured) |
+| **Analytical skills** | 15% | [04_Code0_Usage_Reflection.pdf](04_Code0_Usage_Reflection.pdf), [05_Final_QA_Assessment_Report.pdf](05_Final_QA_Assessment_Report.pdf) | Completed (Analysis & Source Verification) |
+| **Documentation quality** | 10% | `README.md`, PDF reports, Excel workbooks | Completed |
+
 ## Conclusion
 
 The assessment delivers a complete, verified test suite (32 test cases), environment setup, independent source-code ground truth, and honest blocker documentation. Functional AI testing remains outstanding until an authenticated, sandbox-capable AI provider is available.
