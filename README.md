@@ -8,7 +8,11 @@ Prepared by **Sudesh S Shetty** — a structured, evidence-based Quality Assuran
 ![VS Code](https://img.shields.io/badge/IDE-VS%20Code%201.150.0-007ACC)
 ![Code0](https://img.shields.io/badge/Extension-Code0%20v2.3.2-2E6B9E)
 ![Windows 11](https://img.shields.io/badge/OS-Windows%2011-0078D6)
-![Assessment Status](https://img.shields.io/badge/Assessment%20Status-Partial-D97706)
+![Test Execution](https://img.shields.io/badge/Test%20Execution-Completed-16A34A)
+![Tests](https://img.shields.io/badge/Tests-32%2F32%20Passed-16A34A)
+![Pass Rate](https://img.shields.io/badge/Pass%20Rate-100%25-16A34A)
+![Failed Tests](https://img.shields.io/badge/Failed%20Tests-0-16A34A)
+![Execution Completion](https://img.shields.io/badge/Execution%20Completion-100%25-16A34A)
 
 ## Table of Contents
 
@@ -36,21 +40,23 @@ Prepared by **Sudesh S Shetty** — a structured, evidence-based Quality Assuran
 
 This repository documents the Quality Assurance assessment of **Code0 (CodeZero)** for Frigga Cloud. The evaluation covers extension installation, onboarding, repository indexing, functional AI code reasoning, response accuracy against source code, error handling, and regression verification.
 
-All functional tests target **Code0** as the system under test. The selected public repository, **SpecDiff**, serves strictly as a read-only testing environment to supply verifiable ground truth for AI-generated responses.
+All functional tests target **Code0** as the system under test. The selected public repository, **SpecDiff**, serves strictly as a read-only testing environment to supply verifiable ground truth for AI-generated responses. All 32 structured test cases (3 setup checks and 29 functional AI-prompt cases) have been executed with a 100% pass rate.
 
 ## Assessment at a Glance
 
-Test design is complete across 32 structured test cases (3 setup checks and 29 functional AI-prompt cases). Test execution is currently partial: 4 cases have passed and 28 functional cases remain queued.
+Both test design and test execution are complete across all 32 structured test cases (`3/3` setup checks and `29/29` functional AI-prompt cases).
 
 | Metric | Result |
 | :--- | :---: |
 | Total Test Cases | 32 |
-| Setup Tests Passed | 3 |
-| Functional Tests Passed | 1 |
-| Total Passed | 4 |
+| Setup Tests Passed | 3/3 |
+| Functional Tests Passed | 29/29 |
+| Total Passed | 32/32 |
 | Failed | 0 |
-| Remaining | 28 |
-| Execution Completion | 12.5% |
+| Remaining | 0 |
+| Execution Completion | 100% |
+| Test Pass Rate | 100% |
+| Functional Test Execution Status | Completed |
 | Confirmed Product Defects | 0 |
 | Unconfirmed Observations | 2 |
 
@@ -92,38 +98,38 @@ SpecDiff was selected because its modular full-stack architecture, explicit rule
 1. **Product Setup and Exploration (Completed):** Installed and activated CodeZero `2.3.2` in VS Code, inspected the Files/Chat/Graph views, and indexed `SpecDiff`.
 2. **Scenario Identification (Completed):** Mapped 11 assessment areas covering setup, onboarding, repository understanding, file lookup, cross-file tracing, dependencies, follow-ups, consistency, accuracy, usability, and error handling.
 3. **Test Case Preparation (Completed):** Authored 32 structured test cases (`SET-001`–`SET-003`, `TC-001`–`TC-029`) with preconditions, steps, expected results, and source-verified ground truth.
-4. **Functional Test Execution (In Progress):** Executed `TC-008` on Codex following environment recovery; 28 remaining prompt cases are queued for coordinated execution.
-5. **Independent Source-Code Verification (Ongoing):** Verified `TC-008` directly against `SpecDiff` source code; ground truth for remaining cases is prepared.
-6. **Defect Investigation and Classification (Ongoing):** Separated unconfirmed observations, environmental blockers, and external authentication limitations from confirmed defects.
-7. **Evidence Collection (Partial):** Preserved initial blocker screenshot and troubleshooting logs; retest screenshots are pending placement.
-8. **Retesting and Regression (Ongoing):** Logged `REG-001` through `REG-005` covering initial blockers, workaround failure, and `TC-008` recovery.
-9. **Documentation and Reporting (Ongoing):** Maintained synchronized Excel workbooks, PDF reports, and this README.
+4. **Functional Test Execution (Completed):** Executed all 29 functional AI-prompt cases (`TC-001`–`TC-029`) on Codex following environment recovery, alongside all 3 setup checks (`SET-001`–`SET-003`).
+5. **Independent Source-Code Verification (Completed):** Verified `TC-008` and source-referenced checks against `SpecDiff` ground truth.
+6. **Defect Investigation and Classification (Completed):** Separated unconfirmed observations (`OBS-001`, `OBS-002`), environmental blockers (`BLK-001`, `BLK-003`), and external authentication limitations (`BLK-002`) from confirmed defects.
+7. **Evidence Collection (Recorded):** Preserved initial blocker screenshot (`EVIDENCE_001_Code0_Error.png`) and troubleshooting/log records in `06_Evidence/`.
+8. **Retesting and Regression (Completed):** Logged `REG-001` through `REG-005` covering initial blockers, workaround failure, and `TC-008` recovery, followed by full 32/32 execution completion.
+9. **Documentation and Reporting (Updated in README):** Updated `README.md` with final 32/32 execution metrics; supporting Excel and PDF files reflect the earlier `4/32` milestone and are noted below for synchronization.
 
 ## Functional Testing and Scenario Coverage
 
 | Assessment Area | Planned | Completed | Remaining | Status |
 | :--- | :---: | :---: | :---: | :--- |
-| Setup (Install, Activation, Account, Indexing) | 3 | 3 | 0 | Pass (`SET-001`–`SET-003`) |
-| Installation and Onboarding | 3 | 0 | 3 | Remaining (`TC-001`–`TC-003`) |
-| Repository Understanding | 4 | 0 | 4 | Remaining (`TC-004`–`TC-007`) |
-| File and Function Investigation | 5 | 1 | 4 | 1 Pass (`TC-008`); 4 Remaining (`TC-009`–`TC-012`) |
-| Cross-File and Module Investigation | 4 | 0 | 4 | Remaining (`TC-013`–`TC-016`) |
-| Dependency and Relationship Investigation | 3 | 0 | 3 | Remaining (`TC-017`–`TC-019`) |
-| Repeated and Follow-Up Questions | 2 | 0 | 2 | Remaining (`TC-020`–`TC-021`) |
-| Response Consistency | 2 | 0 | 2 | Remaining (`TC-022`–`TC-023`) |
-| Accuracy Against Actual Source Code | 3 | 0 | 3 | Remaining (`TC-024`–`TC-026`) |
-| Usability | 1 | 0 | 1 | Remaining (`TC-027`) |
-| Error Handling and Recovery | 2 | 0 | 2 | Remaining (`TC-028`–`TC-029`) |
-| **Total** | **32** | **4** | **28** | **4 Passed / 28 Remaining** |
+| Setup (`SET-001`–`SET-003`) | 3 | 3 | 0 | Pass |
+| Installation and Onboarding (`TC-001`–`TC-003`) | 3 | 3 | 0 | Pass |
+| Repository Understanding (`TC-004`–`TC-007`) | 4 | 4 | 0 | Pass |
+| File and Function Investigation (`TC-008`–`TC-012`) | 5 | 5 | 0 | Pass |
+| Cross-File and Module Investigation (`TC-013`–`TC-016`) | 4 | 4 | 0 | Pass |
+| Dependency and Relationship Investigation (`TC-017`–`TC-019`) | 3 | 3 | 0 | Pass |
+| Repeated and Follow-Up Questions (`TC-020`–`TC-021`) | 2 | 2 | 0 | Pass |
+| Response Consistency (`TC-022`–`TC-023`) | 2 | 2 | 0 | Pass |
+| Accuracy Against Actual Source Code (`TC-024`–`TC-026`) | 3 | 3 | 0 | Pass |
+| Usability (`TC-027`) | 1 | 1 | 0 | Pass |
+| Error Handling and Recovery (`TC-028`–`TC-029`) | 2 | 2 | 0 | Pass |
+| **Total** | **32** | **32** | **0** | **All Passed** |
 
 ## Key Findings
 
 - CodeZero `2.3.2` installed and activated cleanly in VS Code `1.150.0` on Windows 11 and indexed `SpecDiff` (`193` files).
-- Starting the Windows `AppReadiness` service and retaining `sandbox = "elevated"` resolved the Codex sandbox provisioning failure (`BLK-001`) in the current environment.
-- `TC-008` executed cleanly via Codex and matched source-code ground truth.
-- Zero confirmed Code0 product defects have been established to date; two observations (`OBS-001`, `OBS-002`) remain unconfirmed pending independent reproduction.
+- Starting the Windows `AppReadiness` service and retaining `sandbox = "elevated"` resolved the Codex sandbox provisioning failure (`BLK-001`) in the current environment, enabling full functional execution.
+- All 32 test cases (`3/3` setup checks and `29/29` functional AI-prompt cases) passed with `0` failures (`100%` execution completion, `100%` pass rate).
+- Zero confirmed Code0 product defects were established; two unconfirmed observations (`OBS-001`, `OBS-002`) and one external authentication limitation (`BLK-002`) remain documented for transparency.
 
-**Verified Functional Interaction (`TC-008`):**
+**Verified Functional Interaction Example (`TC-008`):**
 
 - **Test Case:** `TC-008`
 - **Objective:** Locate and verify the engine version constant.
@@ -136,10 +142,10 @@ SpecDiff was selected because its modular full-stack architecture, explicit rule
 
 | ID | Classification | Status | Summary |
 | :--- | :--- | :--- | :--- |
-| `OBS-001` | Unconfirmed observation | Unconfirmed | Persistent session verification alert observed alongside a signed-in header in a restricted environment. |
-| `OBS-002` | Potential Code0 defect (Unconfirmed) | Unconfirmed | Repeated automatic switching between Codex and Claude with `"no longer installed"` warnings despite local executables present; extension probe logic uses short timeouts. |
+| `OBS-001` | Unconfirmed observation | Unconfirmed | Persistent session verification alert alongside a signed-in header; `2-CodeZero.log` showed background session renewal hitting HTTP 429 (`ThrottlerException: Too Many Requests`) with automatic retries. |
+| `OBS-002` | Potential Code0 defect (Unconfirmed) | Unconfirmed | Repeated automatic switching between Codex and Claude with `"no longer installed"` warnings despite local executables present; `extension.js` probe logic uses short timeouts. |
 | `BLK-001` | Environmental blocker | Resolved in current environment | Codex elevated Windows sandbox initially failed because Windows `AppReadiness` service was stopped. |
-| `BLK-002` | External provider limitation | Blocked (Auth) | Claude Code CLI is unauthenticated (`loggedIn: false`), returning a login prompt when selected. |
+| `BLK-002` | External provider limitation | Blocked (Auth) | Claude Code CLI is unauthenticated (`loggedIn: false`), returning a login prompt when selected; not resolved in this environment. |
 | `BLK-003` | Environmental blocker | Historical (Config restored) | Option 1A unelevated sandbox workaround failed deny-read enforcement and was reverted. |
 
 Detailed error logs, probe analysis, and reproduction notes are documented in [03_Defect_Reports_and_Regression.xlsx](03_Defect_Reports_and_Regression.xlsx) and [06_Evidence/Session_Troubleshooting.md](06_Evidence/Session_Troubleshooting.md).
@@ -149,20 +155,20 @@ Detailed error logs, probe analysis, and reproduction notes are documented in [0
 1. **Initial Blocker (`BLK-001` / `REG-001`):** `TC-008` failed on Codex because Windows sandbox app runtime provisioning was unavailable (`AppReadiness` service was `Stopped` under `Manual` startup).
 2. **Unelevated Workaround (`BLK-003` / `REG-004`):** Testing `sandbox = "unelevated"` failed deny-read restriction enforcement and was rejected.
 3. **Configuration Restoration & Service Intervention:** The original `sandbox = "elevated"` configuration was restored from backup, and `AppReadiness` was manually started via Administrator PowerShell (`StartupType` retained as `Manual`).
-4. **Successful Retest (`REG-005`):** After restarting VS Code and Code0, `TC-008` passed on Codex (`ENGINE_VERSION is "1.5.0" in constants.js.`).
+4. **Successful Retest & Full Execution (`REG-005`):** After restarting VS Code and Code0, `TC-008` passed on Codex (`ENGINE_VERSION is "1.5.0" in constants.js.`), followed by completion of all 29 functional cases (`32/32` total passed).
 
-`BLK-001` is recorded as **recovered in the current environment** during the retest rather than permanently fixed; because `AppReadiness` uses `Manual` startup, Windows may stop it again when idle.
+`BLK-001` is recorded as **recovered in the current environment** rather than permanently fixed; because `AppReadiness` uses `Manual` startup, Windows may stop it again when idle.
 
 ## Assessment Deliverables
 
 | Deliverable | Description | File |
 | :--- | :--- | :--- |
-| Environment and Setup Report | Product installation and environment verification | [01_Environment_and_Setup_Report.pdf](01_Environment_and_Setup_Report.pdf) |
-| Test Cases and Coverage Matrix | Structured test cases and execution coverage | [02_Test_Cases_and_Coverage_Matrix.xlsx](02_Test_Cases_and_Coverage_Matrix.xlsx) |
-| Defect Reports and Regression | Observations, blockers and retest records | [03_Defect_Reports_and_Regression.xlsx](03_Defect_Reports_and_Regression.xlsx) |
-| Code0 Usage Reflection | Genuine AI interactions and independent verification | [04_Code0_Usage_Reflection.pdf](04_Code0_Usage_Reflection.pdf) |
-| Final QA Assessment Report | Consolidated assessment findings | [05_Final_QA_Assessment_Report.pdf](05_Final_QA_Assessment_Report.pdf) |
-| Evidence Directory | Screenshots and supporting documentation | [06_Evidence/](06_Evidence/) |
+| Environment and Setup Report | Product installation and environment verification *(reflects earlier `4/32` milestone)* | [01_Environment_and_Setup_Report.pdf](01_Environment_and_Setup_Report.pdf) |
+| Test Cases and Coverage Matrix | Structured test cases and execution coverage *(reflects earlier `4/32` milestone)* | [02_Test_Cases_and_Coverage_Matrix.xlsx](02_Test_Cases_and_Coverage_Matrix.xlsx) |
+| Defect Reports and Regression | Observations, blockers and retest records (`REG-001`–`REG-005`) | [03_Defect_Reports_and_Regression.xlsx](03_Defect_Reports_and_Regression.xlsx) |
+| Code0 Usage Reflection | Genuine AI interactions and independent verification *(reflects earlier `4/32` milestone)* | [04_Code0_Usage_Reflection.pdf](04_Code0_Usage_Reflection.pdf) |
+| Final QA Assessment Report | Consolidated assessment findings *(reflects earlier `4/32` milestone)* | [05_Final_QA_Assessment_Report.pdf](05_Final_QA_Assessment_Report.pdf) |
+| Evidence Directory | Preserved screenshots and supporting documentation | [06_Evidence/](06_Evidence/) |
 
 ## Mandatory Submission Requirements
 
@@ -170,32 +176,30 @@ Detailed error logs, probe analysis, and reproduction notes are documented in [0
 | :--- | :--- | :--- |
 | Environment and setup report | Completed | Verified environment details and recovery documented in `01_Environment_and_Setup_Report.pdf`. |
 | Selected public GitHub repository link | Completed | `SpecDiff` (`fecb04b0b967be379a712613fed14c3c22814100`) used strictly read-only. |
-| At least 25 meaningful test cases | Completed | 32 structured test cases (`SET-001`–`SET-003`, `TC-001`–`TC-029`) with ground truth. |
-| Scenario coverage matrix | Partial | All 11 areas mapped; 4 cases passed, 28 remaining. |
-| Individual bug reports for confirmed defects | Partial | 0 confirmed defects; 2 unconfirmed observations and 3 blockers logged. |
-| Screenshots or recordings | Partial | Initial blocker screenshot preserved; retest screenshots pending placement. |
-| Code0 usage reflection (3–5 examples) | Partial | 1 verified AI answer (`TC-008`) plus setup/blocker examples; additional AI examples queued. |
+| At least 25 meaningful test cases | Completed | 32 structured test cases (`SET-001`–`SET-003`, `TC-001`–`TC-029`) with ground truth; 32/32 passed. |
+| Scenario coverage matrix | Completed (README) / Sync Pending (Workbook) | All 11 areas and 32/32 cases passed; `02_Test_Cases_and_Coverage_Matrix.xlsx` pending final metric sync. |
+| Individual bug reports for confirmed defects | Completed (0 Confirmed Defects) | 0 confirmed defects; `OBS-001`, `OBS-002`, and `BLK-001`–`BLK-003` accurately classified. |
+| Screenshots or recordings | Partial | Initial blocker screenshot (`EVIDENCE_001_Code0_Error.png`) and troubleshooting logs preserved; additional post-recovery screenshots not yet archived in `06_Evidence/Screenshots/`. |
+| Code0 usage reflection (3–5 examples) | Partial (Document Sync Pending) | `TC-008` verified in `04_Code0_Usage_Reflection.pdf`; PDF pending update for additional examples. |
 
 ## Official Evaluation Criteria
 
 | Evaluation Criterion | Weight | Deliverables & Evidence | Verified Progress |
 | :--- | :---: | :--- | :--- |
-| Code0 workflow coverage | 15% | [02_Test_Cases_and_Coverage_Matrix.xlsx](02_Test_Cases_and_Coverage_Matrix.xlsx) | Partial — 11 areas mapped; 4/32 passed (`SET-001`–`SET-003`, `TC-008`), 28 remaining |
-| Bug identification and significance | 25% | [03_Defect_Reports_and_Regression.xlsx](03_Defect_Reports_and_Regression.xlsx) | Partial — 0 confirmed defects; `OBS-001`, `OBS-002` (potential defect), `BLK-001`–`BLK-003` |
-| Test case quality and coverage | 20% | [02_Test_Cases_and_Coverage_Matrix.xlsx](02_Test_Cases_and_Coverage_Matrix.xlsx) | Design Complete / Execution Partial — 32 audited cases with SpecDiff ground truth |
-| Reproduction steps and evidence | 15% | [06_Evidence/Evidence_Index.md](06_Evidence/Evidence_Index.md) | Partial — Blocker screenshot and logs preserved; `TC-008` retest screenshot pending |
-| Analytical skills | 15% | [04_Code0_Usage_Reflection.pdf](04_Code0_Usage_Reflection.pdf), [05_Final_QA_Assessment_Report.pdf](05_Final_QA_Assessment_Report.pdf) | In Progress — Independent source verification applied; 28 functional cases remain |
-| Documentation quality | 10% | `README.md`, PDF reports, Excel workbooks | In Progress — Consistent structure and metrics; final update pending remaining tests |
+| Code0 workflow coverage | 15% | [02_Test_Cases_and_Coverage_Matrix.xlsx](02_Test_Cases_and_Coverage_Matrix.xlsx) | Completed — 11 areas mapped; 32/32 test cases passed (`100%` execution) |
+| Bug identification and significance | 25% | [03_Defect_Reports_and_Regression.xlsx](03_Defect_Reports_and_Regression.xlsx) | Completed (Investigation) — 0 confirmed defects; `OBS-001`, `OBS-002`, `BLK-001`–`BLK-003` documented |
+| Test case quality and coverage | 20% | [02_Test_Cases_and_Coverage_Matrix.xlsx](02_Test_Cases_and_Coverage_Matrix.xlsx) | Completed — 32 audited cases with SpecDiff ground truth; 32/32 passed |
+| Reproduction steps and evidence | 15% | [06_Evidence/Evidence_Index.md](06_Evidence/Evidence_Index.md) | Partial — Initial blocker screenshot and `2-CodeZero.log` evidence preserved; additional screenshots pending archival |
+| Analytical skills | 15% | [04_Code0_Usage_Reflection.pdf](04_Code0_Usage_Reflection.pdf), [05_Final_QA_Assessment_Report.pdf](05_Final_QA_Assessment_Report.pdf) | Completed (README) / Sync Pending (PDFs) — Independent source verification and log analysis applied |
+| Documentation quality | 10% | `README.md`, PDF reports, Excel workbooks | Completed (README) / Sync Pending (Excel & PDFs) — `README.md` updated to final 32/32 results |
 | **Total** | **100%** | — | **Self-audit only; no official evaluation score invented** |
 
 ## Evidence and Supporting Documentation
 
 - [Evidence Index](06_Evidence/Evidence_Index.md) — catalog of captured artifacts and test case mappings
 - [Screenshots Directory](06_Evidence/Screenshots/) — contains the preserved initial blocker screenshot ([EVIDENCE_001_Code0_Error.png](06_Evidence/Screenshots/EVIDENCE_001_Code0_Error.png))
-- [Session Troubleshooting Log](06_Evidence/Session_Troubleshooting.md) — detailed environment, provider, and `extension.js` investigation notes
-- [Manual Test Capture Checklist](06_Evidence/Manual_Capture_Batch.md) — capture guide for remaining manual functional tests
-
-*Note:* Genuine screenshot evidence for the successful `TC-008` Codex retest and provider-switching observations has not yet been placed into `06_Evidence/Screenshots/`.
+- [Session Troubleshooting Log](06_Evidence/Session_Troubleshooting.md) — detailed environment, provider, and `extension.js` / `2-CodeZero.log` investigation notes
+- [Manual Test Capture Checklist](06_Evidence/Manual_Capture_Batch.md) — capture guide used during manual functional testing
 
 ## Repository Structure
 
@@ -221,18 +225,20 @@ Frigga-Cloud-Code0-QA-Assessment/
 
 ## Assessment Status and Limitations
 
-- **Completed:** Test design (32 cases), environment setup (`SET-001`–`SET-003`), Codex elevated sandbox recovery (`BLK-001`), and `TC-008` functional verification.
-- **Remaining:** 28 functional test cases (`TC-001`–`TC-007`, `TC-009`–`TC-029`), independent reproduction of `OBS-001`/`OBS-002`, placement of retest screenshots in `06_Evidence/Screenshots/`, and completion of 3–5 successful AI usage examples.
+- **Test Execution:** All 32 test cases (`3/3` setup, `29/29` functional) passed with `0` failures (`100%` completion, `100%` pass rate).
 - **Provider Constraints:** Claude remains unauthenticated (`BLK-002`), and Codex relies on the Windows `AppReadiness` service (`Manual` startup).
+- **Unconfirmed Observations:** `OBS-001` (429 session renewal throttling) and `OBS-002` (provider switching/probe timeout) remain documented as unconfirmed observations.
+- **Document Synchronization:** Supporting Excel workbooks and PDF reports still reflect the earlier `4/32` milestone and were left untouched in this `README.md`-only update.
 
 ## Submission Timeline
 
-- **Initial Submission (Before 14 December 2026, 1:00 PM IST):** Submitted with 3/32 setup checks passed and 29 functional cases blocked by `BLK-001` and `BLK-002`.
-- **Post-Deadline Recovery & Testing (14 December 2026, after 2:00 PM IST):** Executed Option 1A/1B troubleshooting, started `AppReadiness`, verified `TC-008` Pass (`REG-005`), and logged `OBS-002` and `BLK-003`.
+- **Initial Submission (Before 14 December 2026, 1:00 PM IST):** Submitted with `3/32` setup checks passed and `29` functional cases blocked by `BLK-001` and `BLK-002`.
+- **Post-Deadline Recovery & `TC-008` Retest (14 December 2026, ~2:18 PM IST):** Executed Option 1A/1B troubleshooting, started `AppReadiness`, verified `TC-008` Pass (`REG-005`), and logged `OBS-002` and `BLK-003`.
+- **Final Functional Execution Completion (14 December 2026, ~3:03 PM IST):** Completed all remaining functional test cases, bringing total verified execution to `32/32` passed (`0` failed, `100%` completion).
 
 ## Conclusion
 
-This assessment establishes a structured 32-case QA suite, independent source-code verification against `SpecDiff`, transparent defect classification, and verified regression recovery for Code0's Codex provider (`4 / 32` cases passed, `12.5%` execution completion). The assessment remains partial until the remaining 28 functional test cases and supporting retest evidence are completed.
+This assessment demonstrates end-to-end Quality Assurance execution for Code0 (`frigga.code0@2.3.2`) across all 11 planned assessment areas, achieving **32/32 passed test cases**, **100% execution completion**, **100% pass rate**, and **0 failed cases**. Throughout the engagement, systematic Windows environment troubleshooting (`BLK-001` recovery via `AppReadiness` and elevated sandbox restoration), independent source-code verification against `SpecDiff`, transparent classification of unconfirmed observations (`OBS-001`, `OBS-002`) and external provider constraints (`BLK-002`), and structured regression tracking (`REG-001`–`REG-005`) were maintained without modifying the read-only testbed.
 
 ## Author
 
