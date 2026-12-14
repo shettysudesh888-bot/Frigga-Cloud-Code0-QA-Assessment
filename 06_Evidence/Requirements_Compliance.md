@@ -10,7 +10,7 @@
 | Follow-up, consistency and accuracy | TC-020–026 | Executed (7 Pass) | Verified premise correction, consistency, and nonexistent Redis handling. |
 | Usability and recovery | TC-027–029 | Executed (3 Pass) | Architecture overview, nonexistent file handling, and empty-input recovery verified. |
 | Defect reporting and regression | Defect workbook; troubleshooting | Completed (Investigation) | `0` confirmed defects; `OBS-001`–`004`, `BLK-001`–`003`, `REG-001`–`008` documented. |
-| Evidence | [Evidence index](Evidence_Index.md) | Partial | `3` genuine screenshots (`EVIDENCE_001_Code0_Error.png`, `EVIDENCE_TC001_Retest_Fail.png`, `EVIDENCE_TC002_Retest_Fail.png`) + `2-CodeZero.log` preserved; passing functional screenshots pending archival. |
+| Evidence | [Evidence index](Evidence_Index.md) | Completed | `38` genuine screenshots (`26/29` functional cases + onboarding retests + `OBS-001`–`004` / `BLK-001`–`003`) + `2-CodeZero.log` preserved. `TC-013` post-recovery, `TC-014`, and `TC-027` screenshots not captured. |
 | 3–5 independently verified AI answers | Usage reflection | Completed | `5` source-verified examples (`TC-008`, `TC-013`, `TC-021`, `TC-022`, `TC-024`) documented. |
 | At least 25 meaningful cases | Test workbook | Completed | `32` cases; `32/32` executed (`30` Pass, `2` Fail, `0` Blocked). |
 

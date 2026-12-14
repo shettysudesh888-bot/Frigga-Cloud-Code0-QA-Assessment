@@ -149,7 +149,7 @@ Five verified examples are documented in [04_Code0_Usage_Reflection.pdf](04_Code
 | 3. At least 25 meaningful test cases | Completed | `32` test cases (`32/32` executed: `30` Pass, `2` Fail) |
 | 4. Scenario coverage matrix | Completed | All `11` areas covered in `02_Test_Cases_and_Coverage_Matrix.xlsx` |
 | 5. Bug reports for confirmed defects | Completed (Investigation) | `0` confirmed defects; `OBS-001`–`004`, `BLK-001`–`003` documented |
-| 6. Screenshots or recordings | Partial | `3` genuine screenshots (`EVIDENCE_001_Code0_Error.png`, `EVIDENCE_TC001_Retest_Fail.png`, `EVIDENCE_TC002_Retest_Fail.png`) & `2-CodeZero.log` preserved; passing functional screenshots pending archival |
+| 6. Screenshots or recordings | Completed | `38` genuine screenshots (`26/29` functional cases + all blockers/observations) & `2-CodeZero.log` archived in `06_Evidence/` |
 | 7. Code0 usage reflection (3–5 examples) | Completed | `5` verified examples in [04_Code0_Usage_Reflection.pdf](04_Code0_Usage_Reflection.pdf) |
 
 ## Official Evaluation Criteria
@@ -159,22 +159,33 @@ Five verified examples are documented in [04_Code0_Usage_Reflection.pdf](04_Code
 | Code0 workflow coverage | 15% | [02_Test_Cases_and_Coverage_Matrix.xlsx](02_Test_Cases_and_Coverage_Matrix.xlsx) | Completed (`32/32` executed across 11 areas) |
 | Bug identification and significance | 25% | [03_Defect_Reports_and_Regression.xlsx](03_Defect_Reports_and_Regression.xlsx) | Completed (`OBS-001`–`004`, `BLK-001`–`003` classified) |
 | Test case quality and coverage | 20% | [02_Test_Cases_and_Coverage_Matrix.xlsx](02_Test_Cases_and_Coverage_Matrix.xlsx) | Completed (`32` cases with source ground truth) |
-| Reproduction steps and evidence | 15% | [06_Evidence/Evidence_Index.md](06_Evidence/Evidence_Index.md) | Partial (Logs + `3` genuine screenshots: `EVIDENCE_001`, `TC001` & `TC002` retests; passing screenshots pending archival) |
+| Reproduction steps and evidence | 15% | [06_Evidence/Evidence_Index.md](06_Evidence/Evidence_Index.md) | Completed (`38` genuine screenshots + `2-CodeZero.log` archived; `TC-013` success, `TC-014`, `TC-027` screenshots not captured) |
 | Analytical skills | 15% | [04_Code0_Usage_Reflection.pdf](04_Code0_Usage_Reflection.pdf), [05_Final_QA_Assessment_Report.pdf](05_Final_QA_Assessment_Report.pdf) | Completed (Independent source & log verification) |
 | Documentation quality | 10% | `README.md`, Excel workbooks, PDF reports | Completed |
 | **Total** | **100%** | — | **Self-audit only; no official evaluation score invented** |
 
 ## Evidence and Screenshots
 
-- [Evidence Index](06_Evidence/Evidence_Index.md)
-- [Screenshots Directory](06_Evidence/Screenshots/)
-  - [EVIDENCE_001_Code0_Error.png](06_Evidence/Screenshots/EVIDENCE_001_Code0_Error.png) — initial Codex sandbox provisioning & session alert (`BLK-001`, `OBS-001`)
-  - [EVIDENCE_TC001_Retest_Fail.png](06_Evidence/Screenshots/EVIDENCE_TC001_Retest_Fail.png) — `TC-001` retest (`REG-007`: 12s, 975 tokens, 1 tool; `Fail`)
-  - [EVIDENCE_TC002_Retest_Fail.png](06_Evidence/Screenshots/EVIDENCE_TC002_Retest_Fail.png) — `TC-002` retest (`REG-008`: 5s, 606 tokens, 1 tool; `Fail`)
-- [Session Troubleshooting Log](06_Evidence/Session_Troubleshooting.md)
-- [Manual Capture Checklist](06_Evidence/Manual_Capture_Batch.md)
+All **38 genuine screenshots** are cataloged with clickable links in [Evidence Index](06_Evidence/Evidence_Index.md) and stored in [Screenshots Directory](06_Evidence/Screenshots/). Prioritized highlights:
 
-*Note:* Passing functional test screenshots (`TC-003`–`TC-029`) have not yet been archived as local image files in `06_Evidence/Screenshots/`.
+- **Blockers, Recovery & Onboarding Retests:**
+  - [EVIDENCE_001_Code0_Error.png](06_Evidence/Screenshots/EVIDENCE_001_Code0_Error.png) (`BLK-001`, `OBS-001`)
+  - [EVIDENCE_BLK001_AppReadiness_Running.png](06_Evidence/Screenshots/EVIDENCE_BLK001_AppReadiness_Running.png) (`AppReadiness` Running)
+  - [EVIDENCE_OBS002_Provider_Switching_Claude_Auth.png](06_Evidence/Screenshots/EVIDENCE_OBS002_Provider_Switching_Claude_Auth.png) (`OBS-002`, `BLK-002`)
+  - [EVIDENCE_BLK003_Unelevated_Sandbox_Error.png](06_Evidence/Screenshots/EVIDENCE_BLK003_Unelevated_Sandbox_Error.png) (`BLK-003`)
+  - [EVIDENCE_TC001_Retest_Fail.png](06_Evidence/Screenshots/EVIDENCE_TC001_Retest_Fail.png) (`TC-001`, `REG-007`)
+  - [EVIDENCE_TC002_Retest_Fail.png](06_Evidence/Screenshots/EVIDENCE_TC002_Retest_Fail.png) (`TC-002`, `REG-008`)
+- **Prioritized Functional Test Evidence:**
+  - [EVIDENCE_TC008_Pass.png](06_Evidence/Screenshots/EVIDENCE_TC008_Pass.png) (`TC-008`) | [EVIDENCE_OBS003_TC013_Usage_Limit.png](06_Evidence/Screenshots/EVIDENCE_OBS003_TC013_Usage_Limit.png) (`TC-013` / `OBS-003`)
+  - [EVIDENCE_TC020_Pass_Run1.png](06_Evidence/Screenshots/EVIDENCE_TC020_Pass_Run1.png) & [EVIDENCE_TC020_Pass_Followup.png](06_Evidence/Screenshots/EVIDENCE_TC020_Pass_Followup.png) (`TC-020`)
+  - [EVIDENCE_TC021_Pass_Run1.png](06_Evidence/Screenshots/EVIDENCE_TC021_Pass_Run1.png) & [EVIDENCE_TC021_Pass_Followup.png](06_Evidence/Screenshots/EVIDENCE_TC021_Pass_Followup.png) (`TC-021`)
+  - [EVIDENCE_TC022_Pass_Run1.png](06_Evidence/Screenshots/EVIDENCE_TC022_Pass_Run1.png) & [EVIDENCE_TC022_Pass_Run2.png](06_Evidence/Screenshots/EVIDENCE_TC022_Pass_Run2.png) (`TC-022`)
+  - [EVIDENCE_TC023_Pass_Run1.png](06_Evidence/Screenshots/EVIDENCE_TC023_Pass_Run1.png) & [EVIDENCE_TC023_Pass_Run2.png](06_Evidence/Screenshots/EVIDENCE_TC023_Pass_Run2.png) (`TC-023`)
+  - [EVIDENCE_TC024_Pass.png](06_Evidence/Screenshots/EVIDENCE_TC024_Pass.png) (`TC-024`) | [EVIDENCE_TC026_Pass.png](06_Evidence/Screenshots/EVIDENCE_TC026_Pass.png) (`TC-026`)
+  - [EVIDENCE_TC028_Pass.png](06_Evidence/Screenshots/EVIDENCE_TC028_Pass.png) (`TC-028`) | [EVIDENCE_TC029_Pass_Run1.png](06_Evidence/Screenshots/EVIDENCE_TC029_Pass_Run1.png) & [EVIDENCE_TC029_Pass_Followup.png](06_Evidence/Screenshots/EVIDENCE_TC029_Pass_Followup.png) (`TC-029`)
+- **Logs & Checklists:** [Session Troubleshooting Log](06_Evidence/Session_Troubleshooting.md) | [Manual Capture Checklist](06_Evidence/Manual_Capture_Batch.md)
+
+*Note:* Standalone screenshots for `TC-013` (post-recovery success), `TC-014`, and `TC-027` were not captured.
 
 ## Repository Directory Structure
 
@@ -194,10 +205,7 @@ Frigga-Cloud-Code0-QA-Assessment/
     ├── README.md
     ├── Requirements_Compliance.md
     ├── Session_Troubleshooting.md
-    └── Screenshots/
-        ├── EVIDENCE_001_Code0_Error.png
-        ├── EVIDENCE_TC001_Retest_Fail.png
-        └── EVIDENCE_TC002_Retest_Fail.png
+    └── Screenshots/   (38 genuine PNG screenshots — see Evidence_Index.md)
 ```
 
 ## Assessment Conclusion
