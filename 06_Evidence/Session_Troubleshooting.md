@@ -38,3 +38,8 @@ CodeZero's provider picker lists Claude, Codex, Copilot, Cursor and OpenRouter. 
    - Also observed `08:45:15.733 UTC`: `naming: session s1797061010829904 — spawn EINVAL` immediately after `TC-008` telemetry (`08:45:15.075 UTC`).
    - Verified `codex-cli 0.177.1` and `Claude 2.1.345 (Claude Code)` are installed; `AppReadiness` auto-stopped (`Stopped / Manual`) when idle.
    - Checked `UIAutomation` from this terminal session: no interactive desktop window handles are exposed to this background shell, so direct GUI automation of the VS Code CodeZero webview is not possible from here.
+7. **Full Manual Functional Execution Completion (`TC-001`–`TC-029`, 14 December 2026, ~15:59 IST):**
+   - All 29 functional test cases were manually executed in CodeZero (Codex provider).
+   - **Results:** `27` Pass (`TC-003`–`TC-029`), `2` Fail (`TC-001` could not determine account state from chat; `TC-002` could not confirm complete prerequisites/VS Code version). Combined with `SET-001`–`SET-003`: `32 / 32` executed (`100%`), `30` Pass (`93.75%`), `2` Fail, `0` Blocked.
+   - **Additional Observations (`OBS-003`):** During `TC-013`, encountered provider usage limits and a Codex access token refresh failure after authentication changes despite CLI login; recovered by restarting VS Code/provider processes and starting a fresh session.
+   - **Graceful Handling Verified:** Nonexistent files (`TC-028`), absent Redis cache (`TC-024`), misleading premises (`TC-020`, `TC-021`), and empty input (`TC-029`) were all handled cleanly without fabrication or crashes.
