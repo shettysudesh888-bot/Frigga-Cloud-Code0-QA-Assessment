@@ -1,0 +1,1 @@
+Evidence: Screenshots/EVIDENCE_001_Code0_Error.png is a genuine VS Code screenshot showing the provider and session errors. Session_Troubleshooting.md records observations and limits. No successful Code0 answer or recording was captured.
