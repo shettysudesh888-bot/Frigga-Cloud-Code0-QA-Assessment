@@ -1,7 +1,7 @@
 # Code0 QA Assessment - Partial Submission
 
 **Candidate:** Sudesh S Shetty  
-**Product under test:** Code0 (CodeZero VS Code extension)  
+**Product under test:** [Code0 (CodeZero VS Code extension)](https://marketplace.visualstudio.com/items?itemName=frigga.code0)  
 **Testing repository:** [SpecDiff](https://github.com/shettysudesh888-bot/SpecDiff)
 
 ## Objective and methodology
@@ -36,3 +36,31 @@ Codex reported that Windows sandbox provisioning was unavailable. Claude returne
 ```
 
 The evidence notes distinguish observed behavior and unconfirmed issues from confirmed defects.
+
+## Testing environment
+
+| Item | Observed value |
+| --- | --- |
+| VS Code / CodeZero | 1.150.0 / 2.3.2 |
+| Git | 2.54.0.windows.1 |
+| Workspace | `C:\SpecDiff`, `main`, `fecb04b0b967be379a712613fed14c3c22814100` |
+| Index | 193 indexed in CodeZero UI |
+
+## Scenario coverage and evidence
+
+Setup was completed; repository understanding, file investigation, cross-file reasoning, consistency and recovery remain blocked. See the [requirements and coverage matrix](06_Evidence/Requirements_Compliance.md) and [evidence index](06_Evidence/Evidence_Index.md).
+
+## Deliverables and review order
+
+1. [Final assessment report](05_Final_QA_Assessment_Report.pdf): findings and limitations.
+2. [Test cases and coverage](02_Test_Cases_and_Coverage_Matrix.xlsx): 32 cases, execution state and corrected source references.
+3. [Defects and regression](03_Defect_Reports_and_Regression.xlsx): no confirmed product defects.
+4. [Environment and setup](01_Environment_and_Setup_Report.pdf).
+5. [Usage reflection](04_Code0_Usage_Reflection.pdf): four observed interactions, not four successful AI answers.
+6. [Troubleshooting](06_Evidence/Session_Troubleshooting.md) and [manual prompts](06_Evidence/Manual_Capture_Batch.md).
+
+## Retesting and conclusion
+
+The engine-version question was attempted with both Codex and Claude. Neither returned a substantive answer. These attempts are troubleshooting, not verification of a confirmed fix. Complete the remaining tests using an authenticated, working provider and compare its actual answers to the cited source before drawing accuracy conclusions.
+
+**Author:** Sudesh S Shetty · [GitHub](https://github.com/shettysudesh888-bot)
